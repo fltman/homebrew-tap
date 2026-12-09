@@ -1,6 +1,6 @@
 cask "glimmer" do
-  version "0.5.2"
-  sha256 "41eb6bbe83ec2def8402a456dd7b32b3647269455dec96fc559998d072019353"
+  version "0.5.3"
+  sha256 "36ea044dbe8cb91dbe5bb3008abe1280c119984dbf320edcc8c40078750f3d34"
 
   url "https://glimmer.brattoo.com/releases/Glimmer-#{version}.dmg"
   name "Glimmer"
