@@ -1,6 +1,6 @@
 cask "jammer" do
-  version "0.6.2"
-  sha256 "e5718e5a1d90a9c479653b313805101a131381528115eb6016b898b7e6d6f366"
+  version "0.6.3"
+  sha256 "cc9283495a0d912d932aa39f721f26a08074d1970d131b8191bd5fa7ec2f3dc7"
 
   url "https://jammer.brattoo.com/releases/J%C3%A4mmer-#{version}.zip"
   name "Jämmer"
